@@ -23,6 +23,8 @@ Four projects follow **1,095 days of U.S. COVID-19 hospital reporting** from 202
 
 ## Explore the work
 
+[Read the one-minute portfolio walkthrough](https://github.com/Preetham9866/Preetham9866/blob/main/PORTFOLIO.md)
+
 [Data source and reproduction guide](https://github.com/Preetham9866/Preetham9866/tree/main/data) · [Connect on GitHub](https://github.com/Preetham9866)
 
 Source for all projects and graphics — [Our World in Data, COVID-19 hospitalizations](https://github.com/owid/covid-19-data/tree/master/public/data/hospitalizations), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These are historical national analyses. No patient identities or simulated records are included.

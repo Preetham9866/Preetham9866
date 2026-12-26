@@ -1,0 +1,13 @@
+Hospital patient days = SUM(Census[Hospital])
+
+ICU patient days = SUM(Census[ICU])
+
+ICU share = DIVIDE([ICU patient days], [Hospital patient days])
+
+Average daily hospital = AVERAGE(Census[Hospital])
+
+Peak ICU = MAX(Census[ICU])
+
+Peak ICU date =
+VAR PeakCount = [Peak ICU]
+RETURN MINX(FILTER(Census, Census[ICU] = PeakCount), Census[Day])
